@@ -1,0 +1,52 @@
+# Simulation artifacts
+*.wlf
+*.vstf
+*.ucdb
+work/
+transcript
+transcript.log
+vsim.dbg
+*.log
+qwave.db
+*.ses
+
+# Compilation outputs
+*.o
+*.so
+*.bin
+design.bin
+
+# QuestaSim/ModelSim files
+_vmake
+_info
+_lib*.qdb
+_lib*.qtl
+_lib*.qpg
+.env_list_file
+.viscom_*
+exempt*
+*.fsm
+href.log
+sysinfo.log
+compile.log
+run.log
+
+# History and snapshot files
+history
+history.cnt
+snapshot
+version
+stats_log
+
+# Editor files
+*~
+*.swp
+*.save.*
+.DS_Store
+.vscode/
+
+# Build directories
+**/work/
+**/sim/work/
+**/sim/*.log
+**/sim/transcript*
